@@ -1,26 +1,5 @@
 import type { Track } from "../types/trackType";
 import { getAudio } from "./assets";
-import audio_1 from "../assets/audio/Noize MC - Гой Еси.mp3";
-import audio_2 from "../assets/audio/Noize MC - Я не сказочник и не фантаст.mp3";
-import audio_3 from "../assets/audio/Noize Mc - трава у дома.mp3";
-
-export const tracks = [
-  {
-    src: audio_2,
-    title: "^_^",
-    artist: "я сказочник и фантаст",
-  },
-  {
-    src: audio_3,
-    title: ":b",
-    artist: "трава у дома",
-  },
-  {
-    src: audio_1,
-    title: "8)",
-    artist: "гой соси",
-  },
-];
 
 export const audio: Track[] = [
   {
