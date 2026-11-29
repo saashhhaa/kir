@@ -1,14 +1,13 @@
 <script setup lang="ts">
-import { useWindowSize } from "@vueuse/core";
+// import { useWindowSize } from "@vueuse/core";
 import { profile } from "../data/profile.ts";
-import { tracks } from "../data/tracks.ts";
-import AudioPlayer from "./AudioPlayer.vue";
-import { computed } from "vue";
+import DrawingWidget from "./DrawingWidget.vue";
+// import { computed } from "vue";
 
-const { width } = useWindowSize();
-const is_mobile = computed(() => {
-  return width.value < 800;
-});
+// const { width } = useWindowSize();
+// const is_mobile = computed(() => {
+//   return width.value < 800;
+// });
 </script>
 
 <template>
@@ -45,16 +44,20 @@ const is_mobile = computed(() => {
     </div>
   </div>
 
-  <div class="playlist" v-if="is_mobile">
-    <AudioPlayer
-      :artist="tracks[0]?.artist"
-      :src="tracks[0]?.src || ''"
-      :title="tracks[0]?.title || ''"
-    />
+  <div class="drawing-wrapper">
+    <DrawingWidget />
   </div>
-  <div class="playlist" v-else>
-    <AudioPlayer v-for="track in tracks" :key="track.src" v-bind="track" />
-  </div>
+
+  <!--  <div class="playlist" v-if="is_mobile">-->
+  <!--    <AudioPlayer-->
+  <!--      :artist="tracks[0]?.artist"-->
+  <!--      :src="tracks[0]?.src || ''"-->
+  <!--      :title="tracks[0]?.title || ''"-->
+  <!--    />-->
+  <!--  </div>-->
+  <!--  <div class="playlist" v-else>-->
+  <!--    <AudioPlayer v-for="track in tracks" :key="track.src" v-bind="track" />-->
+  <!--  </div>-->
 </template>
 
 <style scoped lang="scss">
@@ -118,6 +121,21 @@ const is_mobile = computed(() => {
 
   &__title {
     padding: 10px;
+  }
+}
+
+.drawing-wrapper {
+  width: 30vw;
+  min-width: 280px;
+  max-width: 500px;
+}
+
+@media (max-width: 800px) {
+  .drawing-wrapper {
+    width: 100%;
+    min-width: 0;
+    max-width: none;
+    margin-bottom: 5vh;
   }
 }
 

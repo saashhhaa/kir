@@ -1,6 +1,6 @@
 // import profile_img from '../assets/images/personal/profile.png'
-import profile_img from "../assets/images/personal/img.png";
-
+// import profile_img from "../assets/images/personal/img.png";
+import profile_img from "../assets/images/personal/маскот.PNG";
 // import profile_img from '../assets/images/personal/profile_ninel.png'
 
 const FOOTER_TEXT = {
@@ -20,7 +20,7 @@ function getCurrentSeason() {
 const currSeason = FOOTER_TEXT[getCurrentSeason()];
 
 export const profile = {
-  NICKNAME: "Кир",
+  NICKNAME: "Кириешка",
   DESCRIPTION: "(( _ _ ))..zzzZ",
   IMAGE: profile_img,
   FOOTER: currSeason,
