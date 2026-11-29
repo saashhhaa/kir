@@ -1,6 +1,6 @@
 // import profile_img from '../assets/images/personal/profile.png'
 // import profile_img from "../assets/images/personal/img.png";
-import profile_img from "../assets/images/personal/маскот.PNG";
+import profile_img from "../assets/images/personal/maskot.png";
 // import profile_img from '../assets/images/personal/profile_ninel.png'
 
 const FOOTER_TEXT = {
