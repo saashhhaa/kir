@@ -194,6 +194,26 @@ export const pictures: Picture[] = [
     image_url: getImage("25/collection_cigarets/тепло11.png"),
     collection_id: 1,
   },
+  {
+    image_url: getImage("27/collection_acvarel/лес грибы птица.JPG"),
+    collection_id: 8,
+  },
+  {
+    image_url: getImage("27/collection_acvarel/поцелуй.JPG"),
+    collection_id: 8,
+  },
+  {
+    image_url: getImage("27/collection_acvarel/сопрана.JPG"),
+    collection_id: 8,
+  },
+  {
+    image_url: getImage("27/collection_acvarel/натюрморт1.png"),
+    collection_id: 8,
+  },
+  {
+    image_url: getImage("27/collection_acvarel/натюрморт2.png"),
+    collection_id: 8,
+  },
   // OTHERS :
   {
     title: "осень №1",
@@ -220,11 +240,9 @@ export const pictures: Picture[] = [
     hashtag_id: 2,
   },
   {
-    title: "коллаж №1",
     description: "мои друзья",
     image_url: getImage("27/коллаж1.JPG"),
     year: 27,
-    hashtag_id: 1,
     track_id: 24,
   },
 
@@ -259,6 +277,72 @@ export const pictures: Picture[] = [
     year: 27,
     hashtag_id: 1,
     track_id: 25,
+  },
+  {
+    title: "нет",
+    image_url: getImage("27/no.PNG"),
+    year: 27,
+    hashtag_id: 2,
+  },
+  {
+    image_url: getImage("27/водка.PNG"),
+    year: 27,
+    hashtag_id: 2,
+  },
+  {
+    image_url: getImage("27/водка2.PNG"),
+    year: 27,
+    hashtag_id: 2,
+  },
+  {
+    title: "олежа",
+    image_url: getImage("27/олежа.PNG"),
+    year: 27,
+    hashtag_id: 2,
+  },
+  {
+    image_url: getImage("27/рыболюди.PNG"),
+    year: 27,
+    hashtag_id: 2,
+  },
+  {
+    title: "старики 1",
+    image_url: getImage("27/старики1.PNG"),
+    year: 27,
+    hashtag_id: 2,
+  },
+  {
+    title: "старики 2",
+    image_url: getImage("27/старики2.PNG"),
+    year: 27,
+    hashtag_id: 2,
+  },
+  {
+    title: "старики 3",
+    image_url: getImage("27/старики3.PNG"),
+    year: 27,
+    hashtag_id: 2,
+  },
+  {
+    title: "характер",
+    image_url: getImage("27/характер.PNG"),
+    year: 27,
+    hashtag_id: 2,
+  },
+
+  {
+    title: "Крысоловы",
+    image_url: getImage("27/collection_kollazh/крысоловы.png"),
+    year: 27,
+    collection_id: 7,
+    track_id: 26,
+  },
+  {
+    title: "изгиб гитары",
+    image_url: getImage("27/collection_kollazh/изгиб_гитары_желтой.png"),
+    year: 27,
+    collection_id: 7,
+    track_id: 27,
   },
   {
     title: "карандаш #1",

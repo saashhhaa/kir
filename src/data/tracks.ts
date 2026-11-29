@@ -258,4 +258,16 @@ export const audio: Track[] = [
     artist: "сибирска язва",
     file_path: getAudio("27/Сибирская Язва - Где-то в небесах.mp3"),
   },
+  {
+    id: 26,
+    title: "крысоловы",
+    artist: "птицу емъ",
+    file_path: getAudio("27/Птицу ЕМЪ - Крысоловы.mp3"),
+  },
+  {
+    id: 27,
+    title: "изгиб гитры желтой",
+    artist: "птицу емъ",
+    file_path: getAudio("27/Птицу ЕМЪ - Изгиб Гитары Жёлтой.mp3"),
+  },
 ];
