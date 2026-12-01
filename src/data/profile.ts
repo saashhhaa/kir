@@ -1,13 +1,13 @@
 // import profile_img from '../assets/images/personal/profile.png'
-// import profile_img from "../assets/images/personal/img.png";
-import profile_img from "../assets/images/personal/maskot.png";
+import profile_img from "../assets/images/personal/maskot2.png";
+import descr_photo from "../assets/images/personal/солдатики.png";
 // import profile_img from '../assets/images/personal/profile_ninel.png'
 
 const FOOTER_TEXT = {
   fall: "｀、ヽ(ノ＞＜)ノ ｀、ヽ｀☂ ",
-  winter: "(｡•́ ︿ •̀｡) ｀、ヽ｀❄",
-  spring: "✿ヽ(°▽°)ノ✿ °｡⋆⸜ 🌸⋆｡°",
-  summer: "(；  ﾉД`) ﾉ  ☀️  ",
+  winter: "(_ n _｡) ｀、ヽ｀❄",
+  spring: "ヽ(°  ▽ °)ノ✿ °｡⋆⸜ 🌸⋆｡°",
+  summer: "(；  ﾉД `) ﾉ  ☀️  ",
 };
 
 function getCurrentSeason() {
@@ -20,8 +20,9 @@ function getCurrentSeason() {
 const currSeason = FOOTER_TEXT[getCurrentSeason()];
 
 export const profile = {
-  NICKNAME: "Кириешка",
+  NICKNAME: "Капоша",
   DESCRIPTION: "(( _ _ ))..zzzZ",
+  DESCR_IMG: descr_photo,
   IMAGE: profile_img,
   FOOTER: currSeason,
   INFO_VISIBILITY: true,

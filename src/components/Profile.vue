@@ -2,6 +2,7 @@
 // import { useWindowSize } from "@vueuse/core";
 import { profile } from "../data/profile.ts";
 import DrawingWidget from "./DrawingWidget.vue";
+
 // import { computed } from "vue";
 
 // const { width } = useWindowSize();
@@ -22,7 +23,7 @@ import DrawingWidget from "./DrawingWidget.vue";
       </h1>
 
       <p class="profile__description">
-        {{ profile.DESCRIPTION }}
+        <img :src="profile.DESCR_IMG" alt="" />
       </p>
       <a class="profile__link" href="https://t.me/veiprq8" target="__blank"
         ><img
@@ -78,6 +79,10 @@ import DrawingWidget from "./DrawingWidget.vue";
     font-size: 0.9rem;
     white-space: pre-line;
     margin: 10px 0 30px 0;
+
+    img {
+      width: 20vw;
+    }
   }
 
   &__link {
@@ -152,6 +157,11 @@ import DrawingWidget from "./DrawingWidget.vue";
   .profile {
     &__image {
       width: 40vw;
+    }
+    &__description {
+      img {
+        width: 30vw;
+      }
     }
   }
 }
