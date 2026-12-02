@@ -240,6 +240,18 @@ export const pictures: Picture[] = [
     hashtag_id: 2,
   },
   {
+    title: "галгофа",
+    image_url: getImage("27/галгофа.png"),
+    year: 27,
+    hashtag_id: [3, 2],
+  },
+  {
+    title: "увядание осени",
+    image_url: getImage("27/увядание осени.png"),
+    year: 27,
+    hashtag_id: 1,
+  },
+  {
     description: "мои друзья",
     image_url: getImage("27/коллаж1.JPG"),
     year: 27,
@@ -348,7 +360,7 @@ export const pictures: Picture[] = [
     title: "карандаш #1",
     image_url: getImage("27/с коровой.png"),
     year: 27,
-    hashtag_id: [2, 3],
+    hashtag_id: [1, 3],
   },
   {
     title: "карандаш №2",
